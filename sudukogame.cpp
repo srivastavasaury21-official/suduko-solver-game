@@ -72,7 +72,7 @@ return true;
 
 
 
-int countspaces()                        //count the spaces to be filled
+int countspaces()                        //counts the spaces to be filled
 { 
     int count=0;
      
@@ -139,4 +139,5 @@ cout<<endl;
 cout<< " You Successfully Solved the SOKDUKO SOLVER !!"<<endl;             
 
 return 0;
+
 }
